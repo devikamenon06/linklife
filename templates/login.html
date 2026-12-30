@@ -1,0 +1,22 @@
+
+{% extends "base.html" %}
+{% block title %}Login | LifeLink{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h1>Welcome Back!</h1>
+    <p>Login to your LifeLink account.</p>
+
+    <form method="POST">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>New to LifeLink? <a href="/register">Create an account</a></p>
+</div>
+{% endblock %}

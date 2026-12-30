@@ -1,0 +1,28 @@
+
+{% extends "base.html" %}
+{% block title %}Become a Donor | LifeLink{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h1>Become a Blood Donor ❤️</h1>
+    <p>Your registration could help someone in need.</p>
+
+    <form method="POST">
+        <label>Blood Group</label>
+        <select name="blood_group" required>
+            <option value="">Select Blood Group</option>
+            {% for group in groups %}
+            <option value="{{ group }}">{{ group }}</option>
+            {% endfor %}
+        </select>
+
+        <label>City</label>
+        <input type="text" name="city" placeholder="Enter your city" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Enter phone number" required>
+
+        <button type="submit">Register as Donor</button>
+    </form>
+</div>
+{% endblock %}

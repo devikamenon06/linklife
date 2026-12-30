@@ -1,0 +1,37 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | LifeLink{% endblock %}
+
+{% block content %}
+
+<section class="dashboard">
+    <h1>Welcome, {{ user.name }}! ❤️</h1>
+    <p>Your small contribution can make a big difference.</p>
+
+    <div class="dashboard-grid">
+
+        <a href="/become-donor" class="dashboard-card">
+            <h2>❤️ Become a Donor</h2>
+            <p>Register yourself as a blood donor and help save lives.</p>
+        </a>
+
+        <a href="/donors" class="dashboard-card">
+            <h2>🩸 Find Donors</h2>
+            <p>Search registered donors by blood group and city.</p>
+        </a>
+
+        <a href="/requests" class="dashboard-card">
+            <h2>📢 Blood Requests</h2>
+            <p>View existing blood requests or post a new request.</p>
+        </a>
+
+        <a href="/logout" class="dashboard-card">
+            <h2>🚪 Logout</h2>
+            <p>Securely log out of your LifeLink account.</p>
+        </a>
+
+    </div>
+</section>
+
+{% endblock %}

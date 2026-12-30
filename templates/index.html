@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLink | Save Lives Together</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>LifeLink ❤️</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/donors">Find Donors</a>
+        <a href="/requests">Blood Requests</a>
+        <a href="/login">Login</a>
+        <a href="/register" class="nav-btn">Join Us</a>
+    </div>
+</nav>
+
+<main class="hero">
+    <p class="tagline">EVERY DROP COUNTS</p>
+
+    <h1>Be Someone's<br>Reason to Live.</h1>
+
+    <p>
+        Connecting blood donors with people in need.<br>
+        One registration. One connection. One life saved.
+    </p>
+
+    <div class="actions">
+        <a href="/register" class="btn">Get Started</a>
+        <a href="/donors" class="btn secondary">Find Blood Donors</a>
+    </div>
+</main>
+
+<section class="container">
+    <h1 style="text-align:center;">How LifeLink Works</h1>
+
+    <div class="dashboard-grid">
+        <div class="dashboard-card">
+            <h2>01. Register</h2>
+            <p>Create your free LifeLink account.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>02. Connect</h2>
+            <p>Find donors by blood group and city.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>03. Help</h2>
+            <p>Connect with people who need support.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    LifeLink © 2026 | Connecting Hearts, Saving Lives.
+    <p>For educational demonstration only. Always confirm blood availability and compatibility with a licensed blood bank or healthcare professional.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

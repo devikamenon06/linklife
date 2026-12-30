@@ -1,0 +1,47 @@
+
+{% extends "base.html" %}
+{% block title %}Blood Requests | LifeLink{% endblock %}
+
+{% block content %}
+<h1>Blood Requests</h1>
+<p>Share a blood requirement or view existing requests.</p>
+
+<div class="form-card">
+    <h2>Post a Blood Request</h2>
+    <form method="POST">
+        <label>Patient Name</label>
+        <input type="text" name="patient_name" required>
+
+        <label>Blood Group</label>
+        <select name="blood_group" required>
+            <option value="">Select Blood Group</option>
+            {% for group in groups %}
+            <option value="{{ group }}">{{ group }}</option>
+            {% endfor %}
+        </select>
+
+        <label>Hospital / City</label>
+        <input type="text" name="location" required>
+
+        <label>Contact Number</label>
+        <input type="tel" name="phone" required>
+
+        <button type="submit">Post Request</button>
+    </form>
+</div>
+
+<h2>Recent Requests</h2>
+
+<div class="donor-grid">
+    {% for request in requests %}
+    <div class="donor-card">
+        <h3>{{ request.patient_name }}</h3>
+        <p>Blood Group: <strong>{{ request.blood_group }}</strong></p>
+        <p>Location: {{ request.location }}</p>
+        <p>Contact: {{ request.phone }}</p>
+    </div>
+    {% else %}
+    <p>No blood requests posted yet.</p>
+    {% endfor %}
+</div>
+{% endblock %}

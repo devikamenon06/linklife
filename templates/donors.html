@@ -1,0 +1,33 @@
+
+{% extends "base.html" %}
+{% block title %}Find Donors | LifeLink{% endblock %}
+
+{% block content %}
+<h1>Find Blood Donors</h1>
+<p>Search registered donors by blood group and city.</p>
+
+<form method="GET" class="search-form">
+    <select name="blood_group">
+        <option value="">All Blood Groups</option>
+        {% for group in groups %}
+        <option value="{{ group }}">{{ group }}</option>
+        {% endfor %}
+    </select>
+
+    <input type="text" name="city" placeholder="Enter city">
+    <button type="submit">Search</button>
+</form>
+
+<div class="donor-grid">
+    {% for donor in donors %}
+    <div class="donor-card">
+        <h2>{{ donor.name }}</h2>
+        <p>Blood Group: <strong>{{ donor.blood_group }}</strong></p>
+        <p>City: {{ donor.city }}</p>
+        <p>Phone: {{ donor.phone }}</p>
+    </div>
+    {% else %}
+    <p>No donors found. Try another search.</p>
+    {% endfor %}
+</div>
+{% endblock %}
